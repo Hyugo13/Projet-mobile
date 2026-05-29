@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Calcul Mental</string>
+    <string name="start_game">Démarrer le jeu</string>
+    <string name="about">À propos</string>
+    <string name="your_answer">Votre réponse</string>
+    <string name="score">Score</string>
+    <string name="lives">Vies</string>
+    <string name="timer">Temps</string>
+    <string name="submit">Soumettre</string>
+    <string name="enter_username">Entrez votre pseudo</string>
+    <string name="confirm">Valider</string>
+    <string name="team_members">Membres du groupe : Achille DECAUX, Hugo MU</string>
+    <string name="features">Fonctionnalités : Calcul aléatoire, Score, Timer, Vie, Combo, Multilingue, Musique d\'ambiance, Bonne/Mauvaise réponse animation et sons</string>
+    <string name="informations">Informations : le score est définit en fonction du temps de réponse de l\'utilisateur, plus il répond vite et plus le score obtenu est haut</string>
+    <string name="back">Retour</string>
+</resources>
