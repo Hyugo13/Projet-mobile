@@ -43,6 +43,9 @@ public class UsernameActivity extends AppCompatActivity {
                     return;
                 }
 
+                ScoreDbHelper dbHelper = new ScoreDbHelper(UsernameActivity.this);
+                dbHelper.insertScore(pseudo, finalScore);
+
                 Toast.makeText(UsernameActivity.this, "Merci " + pseudo + " !", Toast.LENGTH_LONG).show();
                 finish();
             }

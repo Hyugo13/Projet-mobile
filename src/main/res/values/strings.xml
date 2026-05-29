@@ -13,4 +13,6 @@
     <string name="features">Fonctionnalités : Calcul aléatoire, Score, Timer, Vie, Combo, Multilingue, Musique d\'ambiance, Bonne/Mauvaise réponse animation et sons</string>
     <string name="informations">Informations : le score est définit en fonction du temps de réponse de l\'utilisateur, plus il répond vite et plus le score obtenu est haut</string>
     <string name="back">Retour</string>
+    <string name="highscores">Meilleurs scores</string>
+    <string name="no_scores">Aucun score enregistré</string>
 </resources>

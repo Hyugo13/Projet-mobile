@@ -13,4 +13,6 @@
     <string name="features">Features: Random calculations, Score, Timer, Lives, Multilingual, Ambient Music, Good/Bad answer animation and sounds</string>
     <string name="informations">Informations : the score is defined according to the user\'s response time: the faster the user responds, the higher the score.</string>
     <string name="back">Back</string>
+    <string name="highscores">High scores</string>
+    <string name="no_scores">No scores yet</string>
 </resources>
